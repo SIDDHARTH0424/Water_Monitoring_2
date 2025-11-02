@@ -1,0 +1,13 @@
+# Exact versions for reproducibility
+numpy==2.3.2
+pandas==2.3.2
+matplotlib==3.10.7
+seaborn==0.13.2
+scikit-learn==1.7.1
+tensorflow==2.20.0
+joblib==1.5.2
+flask==3.1.2
+flask-cors==6.0.1
+gunicorn==23.0.0
+
+

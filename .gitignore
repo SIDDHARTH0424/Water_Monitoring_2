@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Build outputs
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Model files (large binary files - optional to exclude)
+# ai_model/models/*.pkl
+# ai_model/models/*.h5
+
+# Output files (optional to exclude)
+# ai_model/outputs/
+
+# MongoDB
+*.db
+

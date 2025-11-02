@@ -1,0 +1,110 @@
+.App {
+  min-height: 100vh;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0;
+  background: transparent;
+}
+
+.App-header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 2rem 2.5rem;
+  color: white;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border-bottom: 3px solid #1a3a5f;
+}
+
+.App-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.connection-status {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.connected {
+  color: #a8e6cf;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+.connected::before {
+  content: '●';
+  color: #4caf50;
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+.disconnected {
+  color: #ffb3ba;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+.disconnected::before {
+  content: '●';
+  color: #f44336;
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+.error-message {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+  border-left: 4px solid #e53e3e;
+  border-radius: 6px;
+  padding: 1.5rem;
+  margin: 1.5rem auto;
+  max-width: 800px;
+  text-align: left;
+  color: #c53030;
+  box-shadow: 0 2px 8px rgba(229, 62, 62, 0.1);
+}
+
+.error-message p {
+  margin: 0 0 0.75rem 0;
+  font-weight: 500;
+}
+
+.error-message ol {
+  margin: 0.75rem 0 0 0;
+  padding-left: 1.5rem;
+}
+
+.error-message li {
+  margin-bottom: 0.5rem;
+}
+
+.loading {
+  padding: 3rem 2rem;
+  background: white;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 800px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  color: #5a6c7d;
+}
+
+.loading p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+footer {
+  margin-top: 4rem;
+  padding: 2rem;
+  border-top: 1px solid #e2e8f0;
+  color: #718096;
+  font-size: 0.875rem;
+  text-align: center;
+  background: white;
+}
